@@ -1,0 +1,6 @@
+:root {
+  --paper: #f5f3ee; --ink: #0b0f19; --muted: #626672; --line: #dcd8ce;
+  --brand: #2b3fd0; --accent: #8b93ff;
+  --night: #0b0f19; --panel: #121725; --night-line: #272d3d; --night-text: #f5f3ee; --night-muted: #a9aebd;
+}
+:root[data-theme='dark'] { --paper: #121725; --ink: #f5f3ee; --muted: #a9aebd; --line: #272d3d; }

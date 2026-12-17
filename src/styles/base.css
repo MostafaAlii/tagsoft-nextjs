@@ -1,0 +1,29 @@
+@import 'tailwindcss';
+
+
+@theme inline {
+  --font-sans: var(--font-cairo), system-ui, sans-serif;
+  --breakpoint-nav: 1100px;
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-brand: var(--brand);
+  --color-accent: var(--accent);
+  --color-night: var(--night);
+  --color-panel: var(--panel);
+  --color-night-line: var(--night-line);
+  --color-night-text: var(--night-text);
+  --color-night-muted: var(--night-muted);
+}
+
+@utility wrap {
+  width: min(1180px, 100% - 32px);
+  margin-inline: auto;
+}
+
+@layer base {
+  body { background: var(--paper); color: var(--ink); }
+  button { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+}

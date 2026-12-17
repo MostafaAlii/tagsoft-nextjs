@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "company": "Company",
+    "services": "Services",
+    "process": "How we work",
+    "systems": "Ready systems",
+    "work": "Our work",
+    "faq": "FAQ",
+    "contact": "Talk to us",
+    "theme": "Switch theme",
+    "menu": "Menu"
+  },
+  "hero": {
+    "badge": "Software house",
+    "title1": "We build systems that run",
+    "title2": "companies.",
+    "title3": "And we sell them <em>ready-made</em> too.",
+    "body": "Tagsoft builds systems around the way you operate with Laravel and React, and offers ready modular systems on monthly or yearly plans. Arabic and English from day one, and you own the code on custom projects.",
+    "contact": "Talk to us",
+    "systems": "See ready systems",
+    "note": "A 30-minute call about your operations, with no commitment.",
+    "language": "Arabic first",
+    "ownership": "Code in your name",
+    "support": "Post-launch support"
+  },
+  "invoice": {
+    "demo": "Demo screen",
+    "title": "Sales invoice",
+    "status": "Posted",
+    "item": "Item",
+    "qty": "Qty",
+    "amount": "Amount",
+    "install": "Installation",
+    "maintenance": "Monthly maintenance",
+    "parts": "Spare parts",
+    "total": "Total",
+    "modules": "Modules",
+    "quotes": "Quotes",
+    "invoices": "Invoices",
+    "stock": "Stock",
+    "returns": "Returns",
+    "treasury": "Treasury",
+    "check": "Subscription check",
+    "server": "On the server, before every request",
+    "rtl": "RTL first"
+  },
+  "services": {
+    "label": "Services",
+    "heading": "What we do",
+    "all": "All services →",
+    "readyLabel": "Ready systems",
+    "system": "Sales and purchasing system",
+    "open": "Open systems page →",
+    "custom": {
+      "title": "Custom systems",
+      "text": "Laravel · React, built around your operations"
+    },
+    "ready": {
+      "title": "Ready modular systems",
+      "text": "Pick the system, modules and plan"
+    },
+    "subscriptions": {
+      "title": "Subscriptions and portals",
+      "text": "Module activation with server checks"
+    },
+    "payments": {
+      "title": "Online payments",
+      "text": "Gateways, wallets and recurring invoices"
+    },
+    "accounts": {
+      "title": "Accounts and permissions",
+      "text": "Company, branch and user roles"
+    },
+    "review": {
+      "title": "Code review and support",
+      "text": "We review the code and rank priorities"
+    }
+  },
+  "auth": {
+    "login": "Sign in",
+    "submit": "Sign in",
+    "email": "Email",
+    "password": "Password",
+    "close": "Close",
+    "account": "My account",
+    "profile": "Profile",
+    "dashboard": "Dashboard",
+    "logout": "Sign out"
+  }
+}
