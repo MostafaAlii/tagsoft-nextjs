@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "company": "L'entreprise",
+    "services": "Services",
+    "process": "Notre méthode",
+    "systems": "Systèmes prêts",
+    "work": "Nos réalisations",
+    "faq": "FAQ",
+    "contact": "Parlons-en",
+    "theme": "Changer le thème",
+    "menu": "Menu"
+  },
+  "hero": {
+    "badge": "Entreprise de logiciels",
+    "title1": "Nous construisons des systèmes qui font tourner",
+    "title2": "les entreprises.",
+    "title3": "Et nous les vendons aussi <em>prêts à l'emploi</em>.",
+    "body": "Taj Soft est une entreprise de logiciels : nous créons des systèmes sur mesure pour votre activité avec Laravel et React, et nous proposons des systèmes prêts à l'emploi avec des modules et un abonnement mensuel ou annuel. Arabe et anglais dès le départ, et le code vous appartient dans les projets personnalisés.",
+    "contact": "Parlons-en",
+    "systems": "Voir les systèmes prêts",
+    "note": "Une demi-heure d'appel, nous écoutons votre activité sans aucun engagement.",
+    "language": "Arabe dès le départ",
+    "ownership": "Le code à votre nom",
+    "support": "Support après livraison"
+  },
+  "invoice": {
+    "demo": "Écran de démonstration",
+    "title": "Facture de vente",
+    "status": "Validée",
+    "item": "Article",
+    "qty": "Quantité",
+    "amount": "Montant",
+    "install": "Service d'installation",
+    "maintenance": "Maintenance mensuelle",
+    "parts": "Pièces de rechange",
+    "total": "Total",
+    "modules": "Modules",
+    "quotes": "Devis",
+    "invoices": "Factures",
+    "stock": "Stock",
+    "returns": "Retours",
+    "treasury": "Trésorerie",
+    "check": "Vérification de l'abonnement",
+    "server": "Sur le serveur avant toute demande",
+    "rtl": "RTL en premier"
+  },
+  "services": {
+    "label": "Services",
+    "heading": "Ce que nous faisons",
+    "all": "Tous les services ←",
+    "readyLabel": "Systèmes prêts",
+    "system": "Système de ventes et d'achats",
+    "open": "Ouvrir la page des systèmes ←",
+    "custom": {
+      "title": "Systèmes personnalisés",
+      "text": "Laravel · React sur mesure"
+    },
+    "ready": {
+      "title": "Systèmes prêts avec modules",
+      "text": "Choisissez le système, les modules et l'offre"
+    },
+    "subscriptions": {
+      "title": "Abonnements et portails",
+      "text": "Activation des modules et vérification depuis le serveur"
+    },
+    "payments": {
+      "title": "Paiement et encaissement en ligne",
+      "text": "Portails, portefeuilles et factures récurrentes"
+    },
+    "accounts": {
+      "title": "Comptes et autorisations",
+      "text": "Rôles pour l'entreprise, la succursale et l'utilisateur"
+    },
+    "review": {
+      "title": "Revue de code et support",
+      "text": "Nous relisons le code et priorisons"
+    }
+  },
+  "auth": {
+    "login": "Connexion",
+    "submit": "Se connecter",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "close": "Fermer",
+    "account": "Mon compte",
+    "profile": "Profil",
+    "dashboard": "Tableau de bord",
+    "logout": "Déconnexion"
+  }
+}
