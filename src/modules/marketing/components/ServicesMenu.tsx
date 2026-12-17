@@ -1,6 +1,7 @@
 'use client';
 import { useTranslations } from 'next-intl';
 import { Dropdown } from '@/core/ui/Dropdown';
+import { ChevronIcon } from '@/core/ui/icons';
 
 const services = ['custom', 'ready', 'subscriptions', 'payments', 'accounts', 'review'] as const;
 
@@ -10,7 +11,7 @@ export function ServicesMenu() {
   return (
     <Dropdown
       className="nav:relative"
-      trigger={<>{t('label')} <span aria-hidden>⌄</span></>}
+      trigger={<>{t('label')} <ChevronIcon /></>}
       triggerClassName="flex items-center gap-1 aria-expanded:text-brand"
       panelClassName="mt-3 max-h-[70vh] !overflow-y-auto nav:absolute nav:start-0 nav:top-full nav:w-[380px]"
     >
